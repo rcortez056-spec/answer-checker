@@ -1,0 +1,4 @@
+Here is the data:
+```json
+{"invoice_number": "4821", "total": 1250.0, "currency": "USD"}
+```
