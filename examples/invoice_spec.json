@@ -1,0 +1,16 @@
+{
+  "checks": [
+    {"type": "json_schema", "schema": {
+      "type": "object",
+      "required": ["invoice_number", "total", "currency"],
+      "properties": {
+        "invoice_number": {"type": "string", "minLength": 1},
+        "total": {"type": "number", "minimum": 0},
+        "currency": {"type": "string", "enum": ["USD", "EUR", "GBP"]}
+      },
+      "additionalProperties": false
+    }},
+    {"type": "not_contains", "values": ["as an ai", "i cannot"]},
+    {"type": "length", "max": 400}
+  ]
+}
